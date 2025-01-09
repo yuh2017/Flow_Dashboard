@@ -1,0 +1,85 @@
+/* styles.css */
+body {
+    font-family: Arial, sans-serif;
+}
+
+#choropleth-map1 {
+    border: 1px solid #ccc;
+    width: 100%;
+    height: 100%;
+    border-radius: 0px;
+    margin-bottom: 0px;
+}
+
+#choropleth-map2 {
+    border: 1px solid #ccc;
+    width: 100%;
+    height: 100%;
+    border-radius: 0px;
+    margin-bottom: 0px;
+}
+
+#bar-plot {
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    margin-top: 0px; /* Adjust this value to reduce space */
+}
+
+#scatter-plot {
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    margin-top: 0px; /* Adjust this value to reduce space */
+}
+
+html, body {
+    margin  : 0;
+    padding : 0;
+    height  : 80%;
+}
+
+html {
+    display: block;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent-flex-container {
+    display: flex;
+    flex-direction: column;     /* or row */
+    /* possibly justify-content, align-items, etc. */
+}
+
+.main-wrapper {
+    /* Enable CSS grid layout */
+    display: grid;
+    /* 2 columns, each taking up equal fraction of available width */
+    grid-template-columns: 1fr 1fr;
+  
+    /* 2 rows, auto height (could also set fixed heights if you want) */
+    grid-template-rows: auto auto;
+    /* Space (in pixels) between items in the grid */
+    gap: 20px;
+    /* Optional: If you want to limit the width and center it */
+    /* width: 90%;
+       margin: 0 auto; */
+  }
+
+  .map-container,
+  .bar-container,
+  .scatter-container {
+    /* For clarity, let's give them a fixed height (optional). 
+       Or you can let them size automatically. */
+    height: 500px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    overflow: hidden; /* If needed to avoid scrollbars */
+  }
+
+/* Make the Plotly graphs fill each container */
+.map-container > div,
+.bar-container > div,
+.scatter-container > div {
+  width: 100%;
+  height: 100%;
+}
