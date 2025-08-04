@@ -1,0 +1,12 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>maxLST_2023_C</Description>
+    <Metadata>
+      <MDI key="STATISTICS_MAXIMUM">38.470001220703</MDI>
+      <MDI key="STATISTICS_MEAN">29.706776357603</MDI>
+      <MDI key="STATISTICS_MINIMUM">11.909999847412</MDI>
+      <MDI key="STATISTICS_STDDEV">2.4619962923377</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">32.94</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

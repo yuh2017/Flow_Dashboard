@@ -1,0 +1,12 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>top5pct_mean_temp_C</Description>
+    <Metadata>
+      <MDI key="STATISTICS_MAXIMUM">26.415742874146</MDI>
+      <MDI key="STATISTICS_MEAN">19.93636284436</MDI>
+      <MDI key="STATISTICS_MINIMUM">14.0640001297</MDI>
+      <MDI key="STATISTICS_STDDEV">2.9322788000697</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">29.27</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>
